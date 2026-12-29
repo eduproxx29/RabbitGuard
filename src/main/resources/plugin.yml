@@ -1,0 +1,6 @@
+name: RabbitGuard
+version: 1.0
+main: com.eduproxx.rabbitguard.RabbitGuard
+api-version: '1.21'
+author: EDUPROXX29
+description: Conejos domesticables en huevo, ataque rápido con robo de vida y Modo Berserker (15 conejos por 1 min).
